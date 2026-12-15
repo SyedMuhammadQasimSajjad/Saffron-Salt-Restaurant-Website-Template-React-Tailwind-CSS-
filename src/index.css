@@ -1,0 +1,19 @@
+@import "@fontsource-variable/bricolage-grotesque";
+@import "@fontsource-variable/dm-sans";
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --font-sans: "DM Sans Variable", system-ui, sans-serif;
+  /* Change these 5 colors to re-theme the whole site */
+  --color-plum: #2a1533;
+  --color-saffron: #e8a317;
+  --color-chili: #c8372d;
+  --color-pistachio: #b8c9a3;
+  --color-linen: #f6f2f7;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); background: var(--color-linen); color: var(--color-plum); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+:focus-visible { outline: 3px solid var(--color-saffron); outline-offset: 2px; }
