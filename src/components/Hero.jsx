@@ -14,7 +14,9 @@ export default function Hero() {
       </div>
       <div className="relative">
         <div className="rounded-[2.5rem] bg-saffron p-8 md:p-12">
-          <Plate variant={0} className="w-full" />
+          {hero.image
+              ? <img src={hero.image} alt={hero.imageAlt || "Signature dish"} className="w-full aspect-square object-cover rounded-[1.5rem]" />
+              : <Plate variant={0} className="w-full" />}
         </div>
         <div className="absolute -bottom-6 left-4 md:-left-6 bg-plum text-linen rounded-2xl px-5 py-4 max-w-[16rem] shadow-xl">
           <p className="text-sm text-saffron font-semibold">{tonight.title}</p>

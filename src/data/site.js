@@ -9,6 +9,7 @@ export const site = {
     text: "Seasonal small plates cooked over open fire, with natural wine and a table waiting for you.",
     primary: "Reserve a table",
     secondary: "See the menu",
+    image: "/photos/hero.jpeg",
   },
   tonight: {
     title: "Tonight's special",
@@ -49,11 +50,12 @@ export const site = {
   ],
   legend: "V = vegetarian · VG = vegan. Tell us about any allergies when you order.",
   gallery: [
-    { caption: "From the wood oven" },
-    { caption: "Our corner tables" },
-    { caption: "Fresh from the market" },
-    { caption: "Friday night dessert" },
+    { caption: "From the wood oven", image: "/photos/dish1.jpg" },
+    { caption: "Our corner tables", image: "/photos/dish2.jpg" },
+    { caption: "Fresh from the market", image: "/photos/dish3.jpg" },
+    { caption: "Friday night dessert", image: "/photos/dish4.jpg" },
   ],
+
   hours: [
     ["Tuesday – Thursday", "5:00 pm – 10:00 pm"],
     ["Friday – Saturday", "5:00 pm – 11:30 pm"],
