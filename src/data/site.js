@@ -50,10 +50,10 @@ export const site = {
   ],
   legend: "V = vegetarian · VG = vegan. Tell us about any allergies when you order.",
   gallery: [
-    { caption: "From the wood oven", image: "/photos/dish1.jpg" },
-    { caption: "Our corner tables", image: "/photos/dish2.jpg" },
-    { caption: "Fresh from the market", image: "/photos/dish3.jpg" },
-    { caption: "Friday night dessert", image: "/photos/dish4.jpg" },
+    { caption: "From the wood oven", image: "/photos/dish1.jpeg" },
+    { caption: "Our corner tables", image: "/photos/dish2.jpeg" },
+    { caption: "Fresh from the market", image: "/photos/dish3.jpeg" },
+    { caption: "Friday night dessert", image: "/photos/dish4.jpeg" },
   ],
 
   hours: [
